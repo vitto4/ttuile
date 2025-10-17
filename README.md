@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img alt="Typst" src="https://github.com/vitto4/ttuile/blob/main/docs/ttuile-header.png?raw=true">
+  <picture><img alt="Typst" src="https://github.com/vitto4/ttuile/blob/main/docs/ttuile-header.png?raw=true"></picture>
 </h1>
 
 <p align="center">
@@ -22,7 +22,7 @@
   </a>
 </p>
 
-> [!NOTE]
+> **Note**
 > 
 > This template targets French students, so you may see French words here and there.
 > Should you want to write your report in another language, there's a workaround, see [Notes](#-notes).
